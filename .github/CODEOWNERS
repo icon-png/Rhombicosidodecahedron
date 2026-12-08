@@ -1,0 +1,33 @@
+# CODEOWNERS
+#
+# Замените @backend-lead, @backend-db, @frontend-store, @frontend-cabinet
+# на реальные GitHub-логины после создания репозитория и раскомментируйте правила.
+# Пока файл оставлен безопасным: без несуществующих владельцев.
+#
+# /backend/app/core/                  @backend-lead
+# /backend/app/api/                   @backend-lead
+# /backend/app/services/              @backend-lead
+# /backend/app/db/                    @backend-db
+# /backend/alembic/                   @backend-db
+# /backend/scripts/                   @backend-db
+# /docs/ERD.md                        @backend-db
+# /docs/schema.dbml                   @backend-db
+# /docs/db/                           @backend-db
+#
+# /frontend/src/features/catalog/     @frontend-store
+# /frontend/src/features/product/     @frontend-store
+# /frontend/src/features/cart/        @frontend-store
+# /frontend/src/features/favorites/   @frontend-store
+# /frontend/src/features/checkout/    @frontend-store
+#
+# /frontend/src/components/ui/        @frontend-cabinet
+# /frontend/src/components/layout/    @frontend-cabinet
+# /frontend/src/features/auth/        @frontend-cabinet
+# /frontend/src/features/cabinet/     @frontend-cabinet
+# /frontend/src/features/custom-orders/ @frontend-cabinet
+# /frontend/src/features/admin/       @frontend-cabinet
+# /frontend/src/features/manager/     @frontend-cabinet
+#
+# /.github/                           @backend-lead
+# /compose.yaml                       @backend-lead
+# /infra/                             @backend-lead
