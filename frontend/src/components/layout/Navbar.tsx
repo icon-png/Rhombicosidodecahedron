@@ -43,6 +43,11 @@ export function Navbar() {
             </NavLink>
           )}
           {user && (
+            <NavLink to="/favorites" className={navClass}>
+              Избранное
+            </NavLink>
+          )}
+          {user && (
             <NavLink to="/cabinet" className={navClass}>
               Кабинет
             </NavLink>

@@ -38,9 +38,11 @@ export function LoginPage() {
     <div className="mx-auto max-w-md">
       <div className="border border-line bg-panel p-8">
         <h1 className="text-3xl font-semibold text-ink">Вход</h1>
-        <p className="mt-2 text-sm leading-6 text-muted">
-          Демо-аккаунты: admin@example.com, manager@example.com, customer@example.com.
-        </p>
+        <ul className="mt-2 space-y-1 text-sm leading-6 text-muted">
+          <li>admin@example.com / Admin12345!</li>
+          <li>manager@example.com / Manager12345!</li>
+          <li>customer@example.com / Customer12345!</li>
+        </ul>
         <form className="mt-8 space-y-5" onSubmit={handleSubmit}>
           <div>
             <label className="label" htmlFor="email">

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 export function HomePage() {
   return (
     <div className="space-y-12">
-      <section className="border-b border-line pb-12">
+      <section className="pb-12">
         <h1 className="max-w-3xl text-5xl font-semibold leading-tight tracking-tight text-ink sm:text-6xl">
           Ромбоикосододекаэдр
         </h1>

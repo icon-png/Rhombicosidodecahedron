@@ -1,10 +1,16 @@
 @echo off
 cd /d "%~dp0"
 
-:: Активация виртуального окружения и запуск бэкенда в отдельном окне
-call backend\.venv\Scripts\activate.bat
-start "Backend" python backend\run.py
+echo Starting PostgreSQL...
+powershell -ExecutionPolicy Bypass -File "%~dp0backend\scripts\dev_db.ps1"
+if errorlevel 1 (
+    echo Failed to start PostgreSQL.
+    pause
+    exit /b 1
+)
 
-:: Переход во фронтенд и запуск dev-сервера в текущем окне
+call backend\.venv\Scripts\activate.bat
+start "Backend" cmd /k "python backend\run.py"
+
 cd frontend
 npm run dev
